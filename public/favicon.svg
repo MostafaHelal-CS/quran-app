@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a3a5c"/>
+      <stop offset="100%" stop-color="#0c2340"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0c040"/>
+      <stop offset="100%" stop-color="#c8940a"/>
+    </linearGradient>
+  </defs>
+  <!-- Deep navy background -->
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- Gold border frame -->
+  <rect x="3" y="3" width="58" height="58" rx="12" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity="0.6"/>
+  <!-- Top gold crescent suggestion (decorative arc) -->
+  <path d="M 20 12 Q 32 6 44 12" stroke="url(#gold)" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <!-- Arabic letter ق (Qaf) representing القرآن -->
+  <text x="32" y="42" font-family="Amiri, Traditional Arabic, serif" font-size="30" font-weight="700"
+        text-anchor="middle" fill="url(#gold)">ق</text>
+  <!-- Bottom decorative dots (like end of verse ornament) -->
+  <circle cx="24" cy="54" r="1.5" fill="url(#gold)" opacity="0.6"/>
+  <circle cx="32" cy="55" r="1.5" fill="url(#gold)" opacity="0.6"/>
+  <circle cx="40" cy="54" r="1.5" fill="url(#gold)" opacity="0.6"/>
+</svg>
