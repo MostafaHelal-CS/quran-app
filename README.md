@@ -1,7 +1,5 @@
-# الْقُرْآن الْكَرِيْم — Islamic App (React)
-
-A full-featured Islamic web app converted from Vanilla JS to React + Vite.
-
+QURAN WBSITE
+============================================================================================================
 ## Features
 - 📖 Quran by Juz (parts 1–30)
 - 📜 Surahs list with full text
